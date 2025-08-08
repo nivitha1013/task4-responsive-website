@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <!-- IMPORTANT: viewport for responsive behavior -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Website — Task 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">MySite</div>
+
+      <!-- Mobile nav toggle -->
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+
+      <nav id="main-nav" class="main-nav" role="navigation">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Make your site work on every device</h1>
+        <p>Responsive layout using CSS media queries. Resize the browser or use DevTools to test.</p>
+        <a class="cta" href="#">Get Started</a>
+      </div>
+      <figure class="hero-image">
+        <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=900&q=80" alt="Hero example">
+      </figure>
+    </section>
+
+    <section class="content">
+      <article class="main-col">
+        <h2>Main Content</h2>
+        <p>
+          This column contains the main article. On desktop it sits beside the sidebar.
+          On mobile it will stack above the sidebar.
+        </p>
+        <p>
+          Use percentages, max-width, rem, and media queries to make layouts flexible.
+        </p>
+      </article>
+
+      <aside class="side-col">
+        <h3>Sidebar</h3>
+        <p>Useful links or a short signup form go here.</p>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80" alt="Sidebar example">
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 MySite — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

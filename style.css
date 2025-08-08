@@ -1,0 +1,153 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.hero-inner {
+  flex: 1;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.cta {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+  margin-top: 1rem;
+}
+
+/* Content section */
+.content {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.main-col {
+  flex: 2;
+}
+
+.side-col {
+  flex: 1;
+}
+
+.side-col img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  /* Show menu button, hide nav by default */
+  .nav-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    width: 100%;
+    display: none;
+    background: #222;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .main-nav.show {
+    display: block;
+  }
+
+  /* Stack hero section vertically */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Stack content columns */
+  .content {
+    flex-direction: column;
+  }
+
+  /* Reduce heading size */
+  h1 {
+    font-size: 1.8rem;
+  }
+}
